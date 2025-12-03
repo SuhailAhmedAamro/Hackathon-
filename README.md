@@ -94,8 +94,6 @@ One-click Urdu translation per chapter
 
 
 
----
-
 📂 Repository Structure
 
 📦 project-root
@@ -112,8 +110,6 @@ One-click Urdu translation per chapter
  ┣ sidebars.js              # Sidebar structure
  ┗ README.md                # You are here
 
-
----
 
 🚀 How to Run
 
